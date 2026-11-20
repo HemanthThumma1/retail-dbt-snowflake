@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,status
+1001,1,2025-02-01,Completed
+1002,2,2025-02-02,Completed
+1003,3,2025-02-03,Cancelled
+1004,1,2025-02-06,Completed
+1005,3,2025-02-09,Pending
+1006,3,2025-02-12,Completed
+1007,4,2025-02-15,Refunded
+1008,2,2025-02-18,Completed
+1009,1,2025-02-20,Completed
+1010,5,2025-02-22,Pending

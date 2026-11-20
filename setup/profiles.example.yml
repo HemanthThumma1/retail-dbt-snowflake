@@ -1,0 +1,14 @@
+retail_lab:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "YOUR_ORG-YOUR_ACCOUNT"
+      user: "YOUR_SNOWFLAKE_USERNAME"
+      role: RETAIL_DBT_DEV_ROLE
+      warehouse: RETAIL_DBT_WH
+      database: RETAIL_DBT_LAB
+      schema: DBT_DEV
+      threads: 4
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH') }}"
+      private_key_passphrase: "{{ env_var('DBT_ENV_SECRET_SNOWFLAKE_KEY_PASSPHRASE') }}"

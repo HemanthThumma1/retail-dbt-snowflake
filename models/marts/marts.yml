@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: One row per order, with units and gross line-item value regardless of status.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: order_total
+        data_tests: [not_null]
+
+  - name: mart_customer_sales
+    description: One row per customer, including those with no completed orders. Only completed orders count toward revenue.
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+      - name: completed_order_count
+        data_tests: [not_null]
+      - name: completed_revenue
+        data_tests: [not_null]

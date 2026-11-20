@@ -1,0 +1,17 @@
+name: retail_lab
+version: '1.0.0'
+config-version: 2
+profile: retail_lab
+require-dbt-version: [">=1.10.0", "<1.11.0"]
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  retail_lab:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
