@@ -1,0 +1,10 @@
+retail_lab:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: RETAIL_DBT_DEV_ROLE
+      warehouse: RETAIL_DBT_WH
+      database: RETAIL_DBT_LAB
+      schema: DBT_DEV
+      threads: 4
