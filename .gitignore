@@ -10,4 +10,3 @@ profiles.yml
 *.key
 __pycache__/
 .DS_Store
-configuration/environment.yaml
