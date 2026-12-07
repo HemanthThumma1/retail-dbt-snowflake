@@ -19,5 +19,3 @@ select
 from {{ ref('stg_customers') }} as customers
 left join completed_sales
     on customers.customer_id = completed_sales.customer_id
-
-select * from {{ ref('dim_customers') }}
